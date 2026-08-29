@@ -4,12 +4,14 @@ public class Principal {
 
 	public static void main(String[] args) {
 		
-		Pessoa pessoa1 = new Pessoa();
-		pessoa1.nome = "Ailton";
-		pessoa1.idade = 31;
+		Produto produto1 = new Produto();
+		produto1.nome = "Notebook";
+		produto1.preco = 3.00;
+		produto1.marca = "asus";
 		
-		System.out.println(pessoa1.nome);
-		System.out.println(pessoa1.idade);
+		System.out.println(produto1.nome);
+		System.out.println(produto1.preco);
+		System.out.println(produto1.marca);
 	
 		// TODO Auto-generated method stub
 

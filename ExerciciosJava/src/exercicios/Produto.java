@@ -4,7 +4,7 @@ public class Produto {
 	
 	String nome;
 	double preco;
-	int quantidade;
+	String marca;
 
 	public static void main(String[] args) {
 		
